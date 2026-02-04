@@ -1,0 +1,17 @@
+# Auto Claude data directory
+.auto-claude/
+
+# macOS
+.DS_Store
+*.DS_Store
+
+# MATLAB
+*.asv
+*.m~
+*.autosave
+slprj/
+*.slxc
+
+# Results (optional - uncomment to exclude)
+# results/*.mat
+# results/*.png
